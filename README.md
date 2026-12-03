@@ -121,6 +121,7 @@
 - [pgFormatter](https://github.com/darold/pgFormatter) – PostgreSQL SQL formatter.
 - [sqlfmt](https://github.com/tconbeer/sqlfmt) – SQL formatter for modern codebases.
 - [Prettier Plugin SQL](https://github.com/prettier/plugin-sql) – Prettier support for SQL.
+- [KivaroTools SQL Formatter](https://kivarotools.com/developer/sql-formatter) – Browser-local SQL query formatter, beautifier, linter, and AST analyzer across 19 database dialects.
 
 ## Learning Resources
 
