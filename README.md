@@ -50,6 +50,7 @@
 
 ## GUI Clients
 
+- [DartShell](https://dartshell.com/blogs/mysql-over-ssh-tunnel-mac-dartshell) – Native macOS SQL client with MySQL/PostgreSQL table browsing, queries and SSH-tunneled connections (commercial Pro).
 - [DBeaver](https://github.com/dbeaver/dbeaver) – Universal database tool supporting all major SQL systems.
 - [TablePlus](https://tableplus.com/) – Fast, modern database GUI (commercial).
 - [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) – Open-source cross-platform SQL editor.
