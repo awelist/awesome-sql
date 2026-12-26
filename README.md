@@ -134,6 +134,8 @@
 - [Use The Index, Luke](https://use-the-index-luke.com/) - A free guide to SQL indexing and query performance for developers.
 - [SQL Dojo](https://sqldojo.dev/) - Hands-on SQL exercises on real data in the browser, checked instantly, from the first SELECT to window functions.
 - [SQL Quest](https://sqlquest.app/) - Browser-based SQL interview practice: 300+ challenges checked on their result in SQLite, company-tagged sets and timed mock interviews; free tier with a paid plan.
+- [Data Analytics & SQLite Practice Lab](https://github.com/deskkitindia-arch/data-analytics-sql-dsa-kit-2027) – Open-source browser-based SQLite 3 practice lab (sql.js), A/B SRM simulator, and Google Colab case-study notebooks (MIT).
+
 
 ## Related Awesome Lists
 
