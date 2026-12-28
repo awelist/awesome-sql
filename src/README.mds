@@ -1,41 +1,147 @@
-doc "Awesome Name" {
+doc "Awesome SQL" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of SQL databases, tools, clients, query builders, learning resources, extensions, and ecosystem utilities for working with structured data and relational databases.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Databases" {
+    | - **PostgreSQL** – Powerful open-source relational database.
+    |   https://www.postgresql.org/
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - **MySQL** – Widely used relational database.
+    |   https://www.mysql.com/
+    |
+    | - **MariaDB** – Community-driven fork of MySQL.
+    |   https://mariadb.org/
+    |
+    | - **SQLite** – Lightweight, file-based SQL database.
+    |   https://sqlite.org/
+    |
+    | - **SQL Server** – Microsoft’s relational database engine.
+    |   https://www.microsoft.com/sql-server/
+    |
+    | - **CockroachDB** – Distributed SQL database with PostgreSQL compatibility.
+    |   https://github.com/cockroachdb/cockroach
+    |
+    | - **TiDB** – Distributed SQL database compatible with MySQL.
+    |   https://github.com/pingcap/tidb
+    |
+    | - **DuckDB** – In-process OLAP SQL database optimized for analytics.
+    |   https://github.com/duckdb/duckdb
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "GUI Clients" {
+    | - [DBeaver](https://github.com/dbeaver/dbeaver) – Universal database tool supporting all major SQL systems.
+    | - [TablePlus](https://tableplus.com/) – Fast, modern database GUI (commercial).
+    | - [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) – Open-source cross-platform SQL editor.
+    | - [DataGrip](https://www.jetbrains.com/datagrip/) – JetBrains SQL IDE.
+    | - [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) – SQLite visual interface.
+  }
+
+  section "CLI Tools" {
+    | - [psql](https://www.postgresql.org/docs/current/app-psql.html) – PostgreSQL command-line client.
+    | - [mysql CLI](https://dev.mysql.com/doc/refman/8.0/en/mysql.html) – MySQL client.
+    | - [duckdb CLI](https://duckdb.org/) – DuckDB SQL shell.
+    | - [LiteCLI](https://github.com/dbcli/litecli) – Enhanced SQLite CLI.
+    | - [pgcli](https://github.com/dbcli/pgcli) – Autocompletion and syntax highlighting for PostgreSQL.
+    | - [mycli](https://github.com/dbcli/mycli) – MySQL client with autocomplete.
+  }
+
+  section "Extensions" {
+    | - [PostGIS](https://postgis.net/) – GIS and geospatial SQL processing for PostgreSQL.
+    | - [pgvector](https://github.com/pgvector/pgvector) – Vector search extension for PostgreSQL.
+    | - [TimescaleDB](https://github.com/timescale/timescaledb) – Time-series database built on PostgreSQL.
+    | - [SQLCipher](https://github.com/sqlcipher/sqlcipher) – Encrypted SQLite.
+    | - [DuckDB Extensions](https://duckdb.org/extensions/) – Analytics functions, Parquet, Iceberg, etc.
+  }
+
+  section "Drivers" {
+    section "JavaScript / TypeScript" {
+      | - [pg](https://github.com/brianc/node-postgres) – PostgreSQL driver.
+      | - [mysql2](https://github.com/sidorares/node-mysql2) – MySQL client.
+      | - [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) – SQLite client.
+    }
+
+    section "Python" {
+      | - [psycopg](https://github.com/psycopg/psycopg) – PostgreSQL driver.
+      | - [mysqlclient](https://github.com/PyMySQL/mysqlclient) – MySQL driver.
+      | - [sqlite3](https://docs.python.org/3/library/sqlite3.html) – Built-in SQLite driver.
+    }
+
+    section "Go" {
+      | - [lib/pq](https://github.com/lib/pq) – PostgreSQL driver.
+      | - [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) – MySQL driver.
+      | - [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) – SQLite driver.
+    }
+
+    section "Rust" {
+      | - [sqlx](https://github.com/launchbadge/sqlx) – Async SQL framework.
+      | - [postgres](https://github.com/sfackler/rust-postgres) – PostgreSQL driver.
     }
   }
 
+  section "ORMs & Query Builders" {
+    section "JavaScript / TypeScript" {
+      | - [Prisma](https://github.com/prisma/prisma) – Type-safe ORM with SQL migrations.
+      | - [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) – SQL-first TypeScript ORM.
+      | - [Sequelize](https://github.com/sequelize/sequelize) – Mature ORM for SQL databases.
+      | - [Kysely](https://github.com/koskimas/kysely) – Type-safe SQL query builder.
+    }
+
+    section "Python" {
+      | - [SQLModel](https://github.com/tiangolo/sqlmodel) – FastAPI-focused ORM.
+      | - [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy) – Leading Python ORM.
+      | - [Peewee](https://github.com/coleifer/peewee) – Lightweight ORM.
+    }
+
+    section "Go" {
+      | - [GORM](https://github.com/go-gorm/gorm) – Go ORM built on top of database/sql.
+      | - [sqlc](https://github.com/sqlc-dev/sqlc) – Generate type-safe Go code from SQL.
+    }
+
+    section "Rust" {
+      | - [Diesel](https://github.com/diesel-rs/diesel) – Type-safe ORM.
+      | - [SeaORM](https://github.com/SeaQL/sea-orm) – Async ORM with migrations.
+    }
+  }
+
+  section "SQL Linters & Formatters" {
+    | - [SQLFluff](https://github.com/sqlfluff/sqlfluff) – Popular SQL linter and formatter.
+    | - [pgFormatter](https://github.com/darold/pgFormatter) – PostgreSQL SQL formatter.
+    | - [sqlfmt](https://github.com/tconbeer/sqlfmt) – SQL formatter for modern codebases.
+    | - [Prettier Plugin SQL](https://github.com/prettier/plugin-sql) – Prettier support for SQL.
+  }
+
+  section "Learning Resources" {
+    | - [PostgreSQL Tutorial](https://www.postgresqltutorial.com/) – Beginner–advanced PostgreSQL learning.
+    | - [SQLBolt](https://sqlbolt.com/) – Interactive SQL lessons.
+    | - [Mode SQL Tutorials](https://mode.com/sql-tutorial/) – Practical SQL training.
+    | - [W3Schools SQL](https://www.w3schools.com/sql/) – Intro to SQL.
+    | - [LeetCode Database Problems](https://leetcode.com/problemset/database/) – SQL problem-solving practice.
+    | - [SQL Style Guide](https://www.sqlstyle.guide/) – Best practices and conventions.
+    | - [QueryCase](https://querycase.com) - Browser-based SQL learning game with detective-themed cases covering SELECT through window functions.
+    | - [The Invoice That Doubled](https://stacktakt.com/examples/sql-challenge/) - Browser-based SQLite exercise on join fanout, payment reconciliation, and testing table grain.
+    | - [Use The Index, Luke](https://use-the-index-luke.com/) - A free guide to SQL indexing and query performance for developers.
+    | - [SQL Dojo](https://sqldojo.dev/) - Hands-on SQL exercises on real data in the browser, checked instantly, from the first SELECT to window functions.
+    | - [SQL Quest](https://sqlquest.app/) - Browser-based SQL interview practice: 300+ challenges checked on their result in SQLite, company-tagged sets and timed mock interviews; free tier with a paid plan.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Databases](https://github.com/brandonhimpfen/awesome-db)
+    | - [Awesome SQLite](https://github.com/brandonhimpfen/awesome-sqlite)
+    | - [Awesome PostgreSQL](https://github.com/brandonhimpfen/awesome-postgres)
+    | - [Awesome MySQL](https://github.com/brandonhimpfen/awesome-mysql)
+    | - [Awesome DB Tools](https://github.com/brandonhimpfen/awesome-db-tools)
   }
 
   section "Contribute" {
@@ -45,17 +151,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
