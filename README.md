@@ -63,6 +63,7 @@
 - [duckdb CLI](https://duckdb.org/) – DuckDB SQL shell.
 - [LiteCLI](https://github.com/dbcli/litecli) – Enhanced SQLite CLI.
 - [pgcli](https://github.com/dbcli/pgcli) – Autocompletion and syntax highlighting for PostgreSQL.
+- [postgres-optimizer-mcp](https://github.com/R7lab/postgres-optimizer-mcp) – Offline PostgreSQL DDL, EXPLAIN JSON, migration lock-mode, and concurrent index optimizer CLI/MCP server.
 - [mycli](https://github.com/dbcli/mycli) – MySQL client with autocomplete.
 
 ## Extensions
