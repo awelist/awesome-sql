@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of SQL databases, tools, clients, query builders, learning resources, extensions, and ecosystem utilities for working with structured data and relational databases.
 
@@ -144,19 +144,19 @@
 - [W3Schools SQL](https://www.w3schools.com/sql/) – Intro to SQL.
 - [LeetCode Database Problems](https://leetcode.com/problemset/database/) – SQL problem-solving practice.
 - [SQL Style Guide](https://www.sqlstyle.guide/) – Best practices and conventions.
-- [QueryCase](https://querycase.com) - Browser-based SQL learning game with detective-themed cases covering SELECT through window functions.
-- [The Invoice That Doubled](https://stacktakt.com/examples/sql-challenge/) - Browser-based SQLite exercise on join fanout, payment reconciliation, and testing table grain.
-- [Use The Index, Luke](https://use-the-index-luke.com/) - A free guide to SQL indexing and query performance for developers.
-- [SQL Dojo](https://sqldojo.dev/) - Hands-on SQL exercises on real data in the browser, checked instantly, from the first SELECT to window functions.
-- [SQL Quest](https://sqlquest.app/) - Browser-based SQL interview practice: 300+ challenges checked on their result in SQLite, company-tagged sets and timed mock interviews; free tier with a paid plan.
+- [QueryCase](https://querycase.com) — Browser-based SQL learning game with detective-themed cases covering SELECT through window functions.
+- [The Invoice That Doubled](https://stacktakt.com/examples/sql-challenge/) — Browser-based SQLite exercise on join fanout, payment reconciliation, and testing table grain.
+- [Use The Index, Luke](https://use-the-index-luke.com/) — A free guide to SQL indexing and query performance for developers.
+- [SQL Dojo](https://sqldojo.dev/) — Hands-on SQL exercises on real data in the browser, checked instantly, from the first SELECT to window functions.
+- [SQL Quest](https://sqlquest.app/) — Browser-based SQL interview practice: 300+ challenges checked on their result in SQLite, company-tagged sets and timed mock interviews; free tier with a paid plan.
 
 ## Related Awesome Lists
 
-- [Awesome Databases](https://github.com/brandonhimpfen/awesome-db)
-- [Awesome SQLite](https://github.com/brandonhimpfen/awesome-sqlite)
-- [Awesome PostgreSQL](https://github.com/brandonhimpfen/awesome-postgres)
-- [Awesome MySQL](https://github.com/brandonhimpfen/awesome-mysql)
-- [Awesome DB Tools](https://github.com/brandonhimpfen/awesome-db-tools)
+- [Awesome Databases](https://github.com/awelist/awesome-db)
+- [Awesome SQLite](https://github.com/awelist/awesome-sqlite)
+- [Awesome PostgreSQL](https://github.com/awelist/awesome-postgres)
+- [Awesome MySQL](https://github.com/awelist/awesome-mysql)
+- [Awesome DB Tools](https://github.com/awelist/awesome-db-tools)
 
 ## Contribute
 
