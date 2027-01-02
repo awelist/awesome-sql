@@ -149,6 +149,7 @@
 - [Use The Index, Luke](https://use-the-index-luke.com/) — A free guide to SQL indexing and query performance for developers.
 - [SQL Dojo](https://sqldojo.dev/) — Hands-on SQL exercises on real data in the browser, checked instantly, from the first SELECT to window functions.
 - [SQL Quest](https://sqlquest.app/) — Browser-based SQL interview practice: 300+ challenges checked on their result in SQLite, company-tagged sets and timed mock interviews; free tier with a paid plan.
+- [T-SQL](https://t-sql.pages.dev/) – Browser-based T-SQL practice application with multiple-choice query-result exercises, plain-language explanations, voice answers, and read-aloud support.
 
 ## Related Awesome Lists
 
